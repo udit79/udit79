@@ -48,11 +48,6 @@ const udit = {
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.shion.dev/api?username=udit79&theme=dark&hide_border=false&include_all_commits=true&count_private=true" />
-  <img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=udit79&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" />
-</p>
-
-<p align="center">
   <img width="70%" src="https://streak-stats.demolab.com/?user=udit79&theme=dark&hide_border=false" />
 </p>
 
